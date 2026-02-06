@@ -26,14 +26,16 @@ Mini TaskHub is a Flutter app with Supabase authentication and task CRUD functio
 - Delete task with delete icon per task
 - Mark task as completed (bonus feature)
 - task editing
--Real-time updates using Supabase Realtime
--Toggle light/dark theme
+
+
 
 🎨 **UI & UX**
 - Dark theme inspired by Figma
 - Custom colors and typography
 - Responsive layout
 - Subtle animations (fade / slide)
+- Toggle light/dark theme
+- Real-time updates using Supabase Realtime
 
 ## Project Setup
 
